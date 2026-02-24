@@ -1,0 +1,11 @@
+{
+  "name": "chatbot-app",
+  "version": "1.0.0",
+  "description": "Simple Chatbot UI that posts questions to a GraphQL endpoint",
+  "scripts": {
+    "start": "npx http-server ./ -p 3000 -c-1",
+    "proxy": "node server.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
